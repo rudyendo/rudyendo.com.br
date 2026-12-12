@@ -148,6 +148,14 @@ export const PracticeAreas: React.FC<PracticeAreasProps> = ({
                       {pillar.summary}
                     </p>
 
+                    <ul className="grid sm:grid-cols-2 gap-x-4 gap-y-1.5 text-sm text-slate-700 mb-5">
+                      {pillar.services.map((service) => (
+                        <li key={service.id} className="leading-snug">
+                          · {service.title}
+                        </li>
+                      ))}
+                    </ul>
+
                     <p className="text-xs sm:text-sm text-slate-500 pt-4 border-t border-slate-200">
                       {pillar.legalBasis}
                     </p>

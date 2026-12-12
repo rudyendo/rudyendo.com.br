@@ -76,17 +76,17 @@ export const NAVIGATION = {
 };
 
 export const HERO_CONTENT = {
-  eyebrow: 'Rudy Endo Advocacia · Desde 2014 · OAB/RN nº 801',
-  titleLine1: 'Segurança jurídica em licitações públicas',
-  titleLine2: 'e gestão condominial.',
+  eyebrow: 'Rudy Endo Advocacia · Desde 2014 · Natal/RN e todo o Brasil',
+  titleLine1: 'Advocacia em licitações públicas',
+  titleLine2: 'e direito condominial.',
   subtitle:
-    'Desde 2014, nossa equipe atua com predominância em Licitações e Contratos Públicos e Direito Condominial, oferecendo também suporte jurídico em demandas imobiliárias, empresariais e cíveis para empresas e condomínios.',
+    'Desde 2014, nossa equipe atua com predominância em Licitações e Contratos Públicos (Lei 14.133/2021) e Direito Condominial, oferecendo também suporte jurídico em demandas imobiliárias, empresariais e cíveis.',
   primaryCta: 'Falar com a equipe',
   secondaryCta: 'Conhecer áreas de atuação',
   supportItems: [
-    'Escritório com atuação desde 2014',
+    'Escritório em Natal/RN desde 2014',
     'Equipe estruturada por frentes de especialidade',
-    'Sede em Natal/RN e atendimento online em todo o Brasil',
+    'Atuação online em todo o Brasil',
   ],
 };
 
@@ -298,6 +298,19 @@ export const HOW_WE_WORK_CONTENT = {
       title: 'Parcerias técnicas',
       description:
         'Suporte jurídico especializado para consultorias de licitação e administradoras de condomínios que necessitam de retaguarda advocatícia qualificada.',
+    },
+  ],
+  coverageTitle: 'Abrangência geográfica e atendimento',
+  coverageItems: [
+    {
+      title: 'Atendimento presencial em Natal/RN e Rio Grande do Norte',
+      description:
+        'Sede localizada no bairro Barro Vermelho, em Natal/RN, para reuniões presenciais mediante agendamento com empresários, síndicos, conselhos fiscais e administradoras da Grande Natal e do estado.',
+    },
+    {
+      title: 'Atuação online em todo o Brasil',
+      description:
+        'Acompanhamento jurídico de licitações eletrônicas (Compras.gov.br, PNCP e portais estaduais e municipais) e assessoria consultiva condominial e empresarial para clientes em qualquer estado.',
     },
   ],
 };

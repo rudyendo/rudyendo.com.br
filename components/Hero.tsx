@@ -23,7 +23,7 @@ export const Hero: React.FC = () => {
         {!imgError && SITE_CONFIG.BRANDING.heroImageUrl ? (
           <img
             src={SITE_CONFIG.BRANDING.heroImageUrl}
-            alt="Sala de reuniões do escritório Rudy Endo Advocacia"
+            alt="Sala de reuniões do escritório Rudy Endo Advocacia em Natal/RN, especializado em licitações públicas e direito condominial"
             width={1600}
             height={900}
             referrerPolicy="no-referrer"

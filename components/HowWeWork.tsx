@@ -56,6 +56,24 @@ export const HowWeWork: React.FC = () => {
             ))}
           </div>
         </div>
+
+        <div className="mt-14 pt-12 border-t border-slate-200">
+          <h3 className="text-xl sm:text-2xl font-semibold text-slate-900 mb-8">
+            {HOW_WE_WORK_CONTENT.coverageTitle}
+          </h3>
+          <div className="grid md:grid-cols-2 gap-8">
+            {HOW_WE_WORK_CONTENT.coverageItems.map((item, idx) => (
+              <div key={idx} className="bg-white border border-slate-200 rounded-2xl p-7">
+                <h4 className="text-lg font-semibold text-slate-900 mb-2.5">
+                  {item.title}
+                </h4>
+                <p className="text-slate-700 leading-[1.65] text-base">
+                  {item.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
